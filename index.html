@@ -1,0 +1,104 @@
+<!doctype html><html lang=ru><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Практикум LOYA</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f8;color:#183347;font:15px/1.55 system-ui}header{background:#122e43;color:white;padding:20px 5%;display:flex;align-items:center;gap:20px;flex-wrap:wrap}strong{font-size:21px;letter-spacing:-.6px}header b{color:#66e7bf}nav,main{max-width:1220px;margin:auto;padding:18px;display:flex;gap:10px;flex-wrap:wrap}main{display:grid;grid-template-columns:310px 1fr;gap:22px;padding-top:0}aside,article{background:white;padding:24px;border-radius:14px;border:1px solid #dce4eb;min-width:0}aside{align-self:start;position:sticky;top:12px;background:#e4eff4}button,a{cursor:pointer;font:600 14px system-ui;background:white;border:1px solid #cedae3;border-radius:7px;padding:10px 14px;color:#224760;text-decoration:none;display:inline-block}button:hover,a:hover{border-color:#079776}.on,.go{color:white;background:#08765e;border-color:#08765e}h2{margin:0 0 18px;line-height:1.25}h3{color:#097860;font-size:15px;border-bottom:1px solid #dbe5eb;padding-bottom:7px}label,.row{display:grid;grid-template-columns:43% 1fr;gap:12px;align-items:center;margin:9px 0;font-size:14px}input,select,textarea{font:inherit;padding:8px;border:1px solid #bdccd7;border-radius:6px;background:white;width:100%;min-width:0;color:#122e43}input[type=checkbox]{width:18px;height:18px;accent-color:#08765e}textarea{height:120px}small{color:#526e80}section{margin:18px 0;padding:14px;background:#f4f8fa;border-radius:9px}footer{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}summary{cursor:pointer;color:#086956;font-weight:600}span{overflow-wrap:anywhere}header input{width:220px;margin-left:auto}pre{white-space:pre-wrap} @media(max-width:800px){main{display:block}aside{position:static;margin-bottom:12px}label{grid-template-columns:1fr}}@media print{header,nav,button,aside{display:none}main{display:block}}
+</style>
+<style>
+body{font:12px Arial,sans-serif;background:#f6f6f6;color:#333;border-top:2px solid #824619;margin:0}header{height:40px;background:white;color:#333;border-bottom:1px solid #ddd;gap:12px;padding:0 12px 0 0;flex-wrap:nowrap}header strong{display:flex;width:149px;align-items:center;padding-left:9px;gap:4px;line-height:15px;font-size:15px;letter-spacing:0}header b{color:#c23645}header input{border:0;font-size:12px;width:180px}#crumb{font-size:14px;color:#555}#rail{position:fixed;width:150px;top:42px;left:0;bottom:0;background:white;border-right:1px solid #ddd;overflow:auto}#rail button{display:flex;align-items:center;width:100%;border:0;border-radius:0;text-align:left;gap:10px;padding:8px 10px 8px 15px;font:12px Arial;min-height:31px;color:#333}#rail button:disabled{cursor:default}#rail i{width:16px;font:700 16px Arial;color:#2d9c65;text-align:center}#rail button:nth-child(-n+4) i{color:#3379a5}#rail .sub{padding-left:48px;color:#777;line-height:16px}#rail .chosen,#rail button:enabled:hover{background:#dfe7f5;color:#25384b}#rail em{margin-left:auto;color:#999}
+body.work nav,body.work main{margin:0 0 0 150px;max-width:none;padding:7px 11px;gap:5px}body.work main{display:block}nav{border-bottom:1px solid #ddd;background:#eee}button,a{font:12px Arial;padding:6px 10px;border-radius:2px;border-color:#ccc;color:#333}button:hover{border-color:#54a973}button.on,button.go{background:#26b653;color:white;border-color:#1ba747}aside,article{background:white;padding:12px;border-radius:2px;border:1px solid #ddd;box-shadow:0 1px 3px #00000008}aside{position:static;margin-bottom:9px;line-height:1.6;font-size:13px}aside h2{display:none}aside summary{color:#376680}aside p{margin:5px 0}h2{font-size:17px;font-weight:400;margin:6px 0 14px}h3{font-size:12px;font-weight:400;color:#888;border-bottom:1px solid #ddd;margin:14px 0 10px;padding:0 0 4px}label,.row{grid-template-columns:24% minmax(0,1fr);font-size:11px;text-align:right;margin:6px 0;gap:10px;color:#666}input,select,textarea{font:12px Arial;border:1px solid #ccc;border-radius:2px;padding:6px;color:#333;min-height:28px}input[type=checkbox]{width:15px;height:15px;min-height:0;accent-color:#365fc3}input[type=date],input[type=time]{max-width:190px}#ldesc textarea{height:46px}input:focus,select:focus{outline:1px solid #83b7e5}input:required:invalid,select:required:invalid{border-color:#c94343}footer{justify-content:flex-end;gap:3px;margin:4px 0}.row{grid-template-columns:48% 1fr;border-bottom:1px dashed #ddd;padding:7px 4px;margin:0}.row small{text-align:left;font-size:11px}.row span{color:#222}.columns{column-count:2;column-gap:24px}.columns>*{break-inside:avoid}.columns h3{margin-top:4px}.gear{font-size:20px;color:#2d9c46}.work article>footer:first-child{background:#eee;margin:-12px -12px 12px;padding:4px 8px}.work article>small{color:#207f48}form{font-size:15px;line-height:1.5}form article{padding:28px}form label,form input,form button{font-size:14px}form h2{font-size:23px}.days{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.days label{display:flex;align-items:center;gap:2px;margin:0}.shop{margin-left:25%}dialog{min-width:280px;border:1px solid #ddd;padding:18px}dialog::backdrop{background:#1234}dialog label{display:flex;flex-direction:row-reverse;justify-content:flex-end;border-bottom:1px solid #eee;padding:6px}
+@media(max-width:800px){#rail{display:none}body.work nav,body.work main{margin:0}.columns{column-count:1}header input{width:100px}#crumb{font-size:11px}label{grid-template-columns:1fr;text-align:left}}
+</style>
+<header><strong><svg width="29" height="29" viewBox="0 0 32 32" stroke="#c23645" fill="none" stroke-width="2"><path d="M0 3h5l5 21h17M7 8h23l-4 12H9M8 14h20M14 8l2 12M22 8l-1 12"/><circle cx="13" cy="28" r="2"/><circle cx="25" cy="28" r="2"/></svg><span>СуперМаг<br><b>Loya</b></span></strong><span id=crumb>Учебная среда</span><input readonly id=who placeholder="Имя и фамилия"></header><nav></nav><main><aside></aside><article></article></main>
+<script>
+const $=q=>document.querySelector(q), esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')
+const tabs=['Купон','Кампания','RFM','Анализ акции','Объединение баз','Сдача'],segments=['Наилучшие','Ценные','Обычные','Новые/случайные','Отток наилучших','Отток ценных','Частые','Неустойчивые','Потерянные','Без покупок'],metrics=['Чеки, шт.','Продажи до скидки, ₽','Средний чек до скидки, ₽','Клиенты с ≥ 3 чеками','Скидки, ₽','Валовая прибыль на участника, ₽']
+const tasks=[
+'Создайте и запустите купон «Выдача на кассе». Описание можно пропустить.<p>Печатный со штрихкодом. Префикс 99, номер 0111. Срок — три календарных дня, включая день выдачи. Выдача по 31.01.2027 включительно, до 99 раз одному клиенту.</p>Приём ежедневно с 00:00 до 23:59. Уберите партнёра. Приём без автоприменения только в Магазине-1 и Магазине-3. Одно использование. Чек от 200 ₽.<p>Скидка 15% на неакционные товары, максимум 1 000 ₽ на чек. Ограничения скидок LOYA действуют. Вознаграждение на чек.</p>',
+'Запустите кампанию «Выдача чека м-1 и м-3» на весь январь 2027 года. Группа «Суммируется». Выдача во всех ТО без партнёра. Аудитория — группа «Все УПЛ», без ограничений.<p>Действие ежедневно с 00:00 до 23:59. Сохраните кампанию и откройте механику выдачи купона из карточки. За покупку от 1 ₽ выдавайте один купон из задания 1. Учитывайте все товары, кроме табака.</p>',
+'На листе RFM присвойте каждому клиенту один сегмент. Внесите сюда численность сегментов.<p>R — дней с последней покупки. F и M — число чеков и сумма за последние 400 дней. Частые клиенты совершили от 13 покупок, высокий оборот строго больше 6 000 ₽.</p>В каждой из первых двух групп порядок одинаковый. Сначала высокий оборот с высокой и низкой частотой, затем низкий оборот в том же порядке.',
+'Отдельная акция за один месяц. На листе «Чеки» одна строка соответствует одному чеку. В «Аудитории» все случайно распределённые участники, включая тех, кто ничего не купил.<p>Маржа до скидок 25%. Всю скидку оплачивает сеть. Прочих затрат нет. Сравните прибыль на участника и оцените эффект для всей тестовой группы относительно контроля.</p>Округляйте только конечные ответы до копеек.',
+'Перенесите в LOYA сегмент из 150 клиентов МП. В LOYA 1 000 записей. Общий ключ — телефон. Приведите его к 11 цифрам с первой цифрой 7. Проверьте уникальность совпадений и сохраните ведущие нули карт.<p>Скопируйте из Excel три столбца без заголовка в порядке ФИО, телефон, карта. Разделитель — табуляция. В комментарии укажите, как подготовите столбец карт для загрузки.</p>',
+'Проверьте заполнение и отправьте работу. Проверяющий получит настройки, расчёты, таблицу и комментарии. Баллы видны только проверяющему.']
+const partner='Без партнёра|Сеть магазинов',groups='Выберите группу|По максимальному|Суммируется|По приоритету|Финальные акции LOYA'
+const F=[
+['Основные настройки',['name','Название'],['desc','Описание','area'],['issue','Тип выдачи','Выдача на кассе|В приложении'],['type','Тип купона','Электронный купон|Печатный купон с ШК|Уникальные купоны-наклейки|Печатный купон без ШК'],['prefix','Префикс'],['code','Номер'], 'Время действия и выдача',['start','Начало','С даты выдачи|С конкретной даты|Время после выдачи'],['end','Окончание','Дата окончания включительно|Период в днях, включая дату начала'],['duration','Количество дней','number'],['fixed','Дата окончания','date'],['until','Последний день выдачи','date'],['limit','Выдач на клиента, не более','number'],'Приём',['partner','Партнёр',partner,'Сеть магазинов'],['auto','Параметры приёма','Без автоприменения|Автоприменение'],...([1,2,3,4].map(i=>['s'+i,'Магазин-'+i,'checkbox'])),['uses','Количество использований','number','1'],['mode','Ограничение в чеке','Количество купонов, шт.|Размер скидки, ₽|Без ограничения'],['max','Максимальный размер','number'],['min','Минимальная сумма чека, ₽','number','0'],'Вознаграждение',['reward','Вид','Скидка|Бонусы'],['amount','Размер','number'],['unit','Единица','%|₽'],['ignore','Игнорировать ограничения скидок LOYA','checkbox'],['target','На что даётся вознаграждение','На чек|На товары|На набор']],
+['Параметры',['title','Название'],['company','Партнёр',partner],['group','Группа кампаний',groups],'Период и место действия',['from','С','date'],['to','По','date'],['all','Все ТО','checkbox'],'Аудитория',['aud','Целевая аудитория','Все|Сегмент|Группа'],['members','Группа участников','Выберите группу|Все УПЛ|Все неУПЛ|Сотрудники|Покупатели|Студенты'],['restriction','Ограничения','Без ограничений|Только новые клиенты'],'Механика',['template','Шаблон механики','Выберите механику|Выдача бонусов|Выдача купона|Выдача подарка']],
+['Выдача купона',['qty','Количество купонов','number','1'],['rule','Купонное правило','Выберите правило|Кофе 50%'],['threshold','Товаров на сумму от, ₽','number'],['goods','Группа товаров','Товары не выбраны|Выбрать все|Кофе|Молочные продукты'],['except','Исключения','Без исключений|Табак|Кофе|Алкоголь']]]
+let D={};const storeKey='loya-web-v1';try{D=JSON.parse(sessionStorage.getItem(storeKey))||{}}catch{}
+let page=0
+function save(){try{sessionStorage.setItem(storeKey,JSON.stringify(D))}catch{}}
+$('#who').value=D.who||'';$('#who').oninput=e=>{D.who=e.target.value;save()}
+function field([k,l,t='text',v='']){
+let opts=t.split('|');if(k=='rule'&&D.live)opts.push(D.name+' · '+D.prefix+D.code)
+let a=D[k]??(t=='checkbox'?false:opts.length>1?opts[0]:v);D[k]=a
+return '<label id="l'+k+'">'+l+(opts.length>1?'<select data-k="'+k+'">'+opts.map(o=>'<option '+(a==o?'selected':'')+'>'+esc(o)+'</option>').join('')+'</select>':t=='area'?'<textarea data-k="'+k+'">'+esc(a)+'</textarea>':'<input data-k="'+k+'" type="'+t+'" '+(t=='checkbox'?a?'checked':'':'value="'+esc(a)+'"')+'>')+'</label>'}
+const visible=k=>({prefix:D.type=='Печатный купон с ШК',code:D.type=='Печатный купон с ШК',duration:D.end?.startsWith('Период'),fixed:!D.end?.startsWith('Период'),members:D.aud=='Группа',max:D.mode!='Без ограничения'})[k]??true
+function rows(i,read=false){return F[i].map(f=>typeof f=='string'?'<h3>'+f+'</h3>':!read?field(f):visible(f[0])&&f[0]!='desc'?'<div class=row><small>'+f[1]+'</small><span>'+esc(typeof D[f[0]]=='boolean'?D[f[0]]?'Да':'Нет':D[f[0]]||'—')+'</span></div>':'').join('')}
+function hide(){document.querySelectorAll('[data-k]').forEach(e=>e.parentElement.style.display=visible(e.dataset.k)?'grid':'none')}
+function act(x){
+if(x=='edit'){if(page){D.cSaved=D.active=false}else{D.saved=D.live=D.active=D.mSaved=false;D.rule='Выберите правило'}}
+if(x=='save'){if(page){if(!D.title.trim()||!D.from||!D.to||D.from>D.to||D.template.startsWith('Выберите'))return alert('Проверьте название, даты и шаблон механики.');D.cSaved=true}else{if(!D.name.trim())return alert('Введите название');D.saved=true}}
+if(x=='start'){if(page){if(!D.mSaved||!D.live||D.template!='Выдача купона')return alert('Для запуска нужны активное правило и сохранённая механика выдачи купона.');D.active=true}else D.live=true}
+if(x=='mechanic'){if(D.template!='Выдача купона')return alert('Этот шаблон недоступен в учебной версии.');D.active=D.mSaved=false;return draw(1,true)}
+if(x=='finish'){if(!D.live||D.rule=='Выберите правило'||!D.threshold||!D.qty)return alert('Укажите активное правило, количество и сумму.');D.mSaved=true}
+draw(page)}
+function btn(a,l){return '<button class=go onclick="act(\''+a+'\')">'+l+'</button>'}
+function shell(p,m){
+ document.body.className='work'
+ document.querySelector('#rail')?.remove()
+ $('#crumb').textContent=m?'Механики  →  Конфигурация':p===0?'Купоны  →  Купонное правило':p===1?'Кампании  →  Информация о кампании':'Практикум  →  '+tabs[p]
+ let menu=['Анкета','Клиенты','Кампании','Цепочки','Купоны','Подарочные сертификаты','Флаеры','Сегментация','Отчёты','Справочники','Чеки','Демо Касса']
+ let b=(t,i,g,sub,active)=>'<button class="'+(sub?'sub ':'')+(active?'chosen':'')+'" '+(i==null?'disabled':'onclick="draw('+i+')"')+'>'+(sub?'':'<i>'+g+'</i>')+t+(!sub&&i!=null?'<em>'+(active?'⌄':'›')+'</em>':'')+'</button>'
+ let s=menu.map((t,i)=>{
+ let n=({1:4,2:1,4:0,7:2,8:3})[i]
+ return b(t,n,['✚','♟','➤','⚭','▥','♚','◇','◕','▥','▤','▧','▱'][i],false,p===n)+(i===2&&p===1?['Кампании','Коммуникации','Шаблоны механик','Шаблоны сообщений','Журнал рассылки'].map((l,j)=>b(l,j===0?1:null,'',true,m?j===2:j===0)).join(''):i===4&&p===0?b('Купонные правила',0,'',true,true):'')
+ }).join('')
+ document.body.insertAdjacentHTML('beforeend','<div id=rail>'+s+'</div>')
+}
+function draw(p,m=false){shell(p,m);
+page=p;let html='',done=p?D.cSaved:D.saved,live=p?D.active:D.live
+$('nav').innerHTML=tabs.map((t,i)=>'<button class="'+(i==p?'on':'')+'" onclick="draw('+i+')">0'+(i+1)+' &nbsp; '+t+'</button>').join('')
+$('aside').innerHTML='<small>ЗАДАНИЕ 0'+(p+1)+' / 06</small><h2>'+tabs[p]+'</h2>'+tasks[p]+'<p>Книга Excel доступна по рабочей ссылке от организатора.</p><small>Работайте в одном браузере. Для сдачи откройте раздел 06.</small>'
+if(p<2){
+let actions=done?'<button onclick="act(\'edit\')">Редактировать</button>'+(live?'':btn('start','▶ Запустить')):btn('save','Сохранить')
+html=m?rows(2)+btn('finish','Сохранить механику'):'<small>'+(live?'● Активно':done?'● Черновик':'НОВАЯ НАСТРОЙКА')+'</small><h2>'+esc(done?p?D.title:D.name:p?'Информация о кампании':'Купонное правило')+'</h2>'+(done?'<footer>'+actions+'</footer>':'')+rows(p,done)+(done&&p?btn('mechanic',esc(D.template))+(D.mSaved?rows(2,true):''):'')+'<footer>'+actions+'</footer>'
+}
+if(p==2)html='<h2>Матрица клиентов</h2>'+segments.map((s,i)=>({0:'<h3>0–30 дней</h3>',4:'<h3>31–89 дней</h3>',8:'<h3>90–399 дней</h3>',9:'<h3>400 дней и более или нет даты</h3>'}[i]||'')+field(['r'+i,s,'number'])).join('')+'<section id=sum></section>'+field(['action','Как вернуть лучших клиентов из оттока?','area'])
+if(p==3)html='<h2>Экономика акции</h2>'+['Тест','Контроль'].map((g,j)=>'<h3>'+g+'</h3>'+metrics.map((l,i)=>field(['a'+(6*j+i),l,'number'])).join('')).join('')+field(['a12','Дополнительная валовая прибыль, ₽','number'])+field(['decision','Стоит ли повторять акцию? Обоснуйте решение.','area'])
+if(p==4)html='<h2>Сегмент для загрузки</h2>'+field(['merge','Вставьте строки из Excel','area'])+'<section id=sum></section>'+field(['method','Как проверили совпадения? Что делать с дублями?','area'])
+if(p==5)html='<h2>Передача результатов</h2>'+[D.live?'Купон запущен':'Купон не запущен',D.active?'Кампания запущена':'Кампания не запущена','Сегментов заполнено '+segments.filter((_,i)=>D['r'+i]).length+' / 10','Показателей заполнено '+Array.from({length:13},(_,i)=>D['a'+i]).filter(Boolean).length+' / 13','Строк в сегменте '+lines().length].map(x=>'<section>'+x+'</section>').join('')+'<button class=go onclick="download()">Отправить работу</button> <button onclick="resetAll()">Начать заново</button>'
+$('aside').innerHTML='<details '+(p>1?'open':'')+'><summary>Условия задания · '+tabs[p]+'</summary>'+$('aside').innerHTML+'</details>'
+if(p<2){
+ if(m)html='<h2><span class=gear>⚙</span> Выдача купона</h2><small>Designer2 (v1.0)</small><hr>Категория: Подарки'+html
+ else if(!done)html='<footer>'+btn('save','✓ Сохранить')+'</footer>'+html
+ else html='<footer>'+actions+'</footer>'+html.replace('<footer>'+actions+'</footer>','').replace('<h2>','<h2><span class=gear>➤</span> ').replace('<h3>','<div class=columns><h3>').replace('<footer>','</div><footer>')
+}
+$('article').innerHTML=html
+if(p===0&&!done){
+ $('#ls1').insertAdjacentHTML('beforebegin','<div class=shop><button onclick="document.querySelector(\'dialog\').showModal()">Выбрать магазины</button> <span id=stores></span></div><dialog><h3>ТОЧКА ПРОДАЖ</h3><footer><button class=go onclick="this.closest(\'dialog\').close()">Применить</button></footer></dialog>')
+ for(let i=1;i<=4;i++)$('dialog').insertBefore($('#ls'+i),$('dialog footer'))
+ let refresh=()=>$('#stores').textContent=[1,2,3,4].filter(i=>D['s'+i]).map(i=>'Магазин-'+i).join(', ')
+ $('dialog').onclose=refresh;refresh()
+}
+if(p<2&&!m&&!done){
+ let z=p?'c':'q'
+ $(p?'#lall':'#lauto').insertAdjacentHTML('afterend','<div class=row><small>Дни недели</small><div class=days>'+['Пн','Вт','Ср','Чт','Пт','Сб','Вс'].map((day,i)=>'<label><input data-k="'+z+i+'" type=checkbox '+(D[z+i]!==false?'checked':'')+'>'+day+'</label>').join('')+'</div></div>'+field([z+'begin','Время с','time','00:00'])+field([z+'stop','Время по','time','23:59']))
+ for(let el of document.querySelectorAll('input[data-k]:not([type=checkbox]),select[data-k]'))el.required=true
+}
+hide();update();save();scrollTo(0,0)}
+function lines(){return (D.merge||'').trim().split(/\r?\n/).filter(Boolean)}
+function update(){if($('#sum'))$('#sum').textContent=page==2?'Распределено клиентов — '+segments.reduce((s,_,i)=>s+Number(D['r'+i]),0)+' / 1 000':'Строк — '+lines().length+'. Различных карт — '+new Set(lines().map(l=>l.split('\t')[2]).filter(Boolean)).size}
+$('article').oninput=e=>{let t=e.target;if(t.dataset.k){D[t.dataset.k]=t.type=='checkbox'?t.checked:t.value;save();hide();update()}}
+
+function download(){alert('Это демонстрация. Для сдачи откройте рабочую ссылку от организатора.')}
+function resetAll(){if(confirm('Удалить черновик?')){sessionStorage.removeItem(storeKey);location.reload()}}
+function start(){
+ $('#who').value=D.who;$('#who').hidden=false;draw(0)
+}
+if(D.id)start()
+else{
+ $('#who').hidden=true
+ $('main').style.display='block'
+ $('main').innerHTML=`<form style="max-width:550px;margin:4vh auto"><article><small>ДЕМО · БЕЗ СДАЧИ</small><h2>Практическое задание</h2><p>Пять заданий по программе лояльности. Вы настроите выдачу купонов, разделите клиентов на сегменты, оцените акцию и объедините две базы.</p><section>Ориентир — 70 минут. Понадобится Excel. Черновик хранится в этой вкладке до её закрытия.</section><label>Имя<input required maxlength=60 id=first autocomplete=given-name></label><label>Фамилия<input required maxlength=60 id=last autocomplete=family-name></label><p><small>Для демонстрации введите вымышленные имя и фамилию. Данные остаются в этой вкладке.</small></p><button class=go>Начать работу →</button></article></form>`
+ $('form').onsubmit=e=>{e.preventDefault();let f=$('#first').value.trim(),l=$('#last').value.trim();if(!f||!l)return;D={who:f+' '+l,id:crypto.randomUUID()};$('main').style.display='';$('main').innerHTML='<aside></aside><article></article>';start()}
+}
+</script></html>
